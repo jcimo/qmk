@@ -10,7 +10,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // If you accidentally put it into bootloader, you can just unplug the USB cable and it'll be back to normal when you plug it back in
 
 
-    // BASE lAYER
+    // BASE LAYER
 
     //      ESC      F1       F2       F3       F4       F5       F6       F7       F8       F9       F10      F11      F12      Play/Pause      Rotary(Mute)
     //      ~        1        2        3        4        5        6        7        8        9        0        -        (=)      BackSpc         Home
@@ -32,12 +32,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // LAYER 1 [while holding Fn]
 
     //      RESET    F13      F14      F15      F16      F17      F18      F19      F20      F21      F22      F23      F24      _               _
-    //      _        _        _        _        _        _        _        _        _        _        _         _       _        Delete          PrntScrn
-    //      _        _        _        _        _        _        _        _        _        _        _         _       _        _               _
-    //      _        _        _        _        _        _        _        _        _        _        _         _                _               _
-    //      _        _        _        _        _        _        _        _        _        _        _         _                _               PgDn
-    //      _        _        _        _        _        _        _        _        _        _        _         _                _        VolU   _
-    //      _        _        _                                   _                          _        _         _       _        Prev     VolD   Next
+    //      _        _        _        _        _        _        _        _        _        _        _        _        _        Delete          PrntScrn
+    //      _        _        _        _        _        _        _        _        _        _        _        _        _        _               _
+    //      _        _        _        _        _        _        _        _        _        _        _        _                 _               _
+    //      _                 _        _        _        _        _        _        _        _        _        _                 _        VolU   _
+    //      _        _        _                                   _                                   _        _        _        Prev     VolD   Next
 
     [1] = LAYOUT(
         RESET,   KC_F13,   KC_F14, KC_F15,  KC_F16,  KC_F17,  KC_F18,  KC_F19,  KC_F20,  KC_F21,  KC_F22,  KC_F23,  KC_F24,  _______,          _______,
